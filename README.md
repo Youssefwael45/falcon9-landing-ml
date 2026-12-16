@@ -12,9 +12,9 @@ Can we predict whether a Falcon 9 first stage will land? This project collects S
 **Author:** Youssef Wael Mahmoud ([@Youssefwael45](https://github.com/Youssefwael45))<br>
 **Course:** IBM Data Science Professional Certificate, Applied Data Science Capstone
 
-📄 **[Read the full presentation (PDF)](presentation/SpaceX_Capstone_Presentation.pdf)**
+📄 **[Read the full presentation (PDF)](<presentation/Data Science Capstone Project Report.pdf>)**
 
-[![Presentation cover](images/cover.png)](presentation/SpaceX_Capstone_Presentation.pdf)
+[![Presentation cover](images/cover.png)](<presentation/Data Science Capstone Project Report.pdf>)
 
 ---
 

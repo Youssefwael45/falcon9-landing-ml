@@ -1,0 +1,19 @@
+# Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Editor and tool settings
+.claude/
+.vscode/
+.idea/
+
+# Course materials and personal notes (kept locally, not published)
+docs/
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
